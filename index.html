@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fbf7f1">
+  <meta name="description" content="Discover beautiful bookmarks, personalised bookmarks and stickers at Page & Petal.">
+  <title>Page & Petal | Little Things, Lovely Stories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT -->
+  <div class="announcement">
+    A little joy for your next reading adventure ✿
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">
+        <span class="logo-flower">✿</span>
+        <span>Page <i>&</i> Petal<small>STATIONERY & LITTLE JOYS</small></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">Our Story</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button class="cart-button" id="openCart" aria-label="Open shopping cart">
+        <span>♡</span> Bag <b id="cartCount">0</b>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-text">
+          <span class="eyebrow">MADE FOR YOUR LITTLE MOMENTS</span>
+          <h1>Little things.<br><em>Lovely stories.</em></h1>
+          <p>
+            From pretty bookmarks to playful stickers,
+            discover little details that make every day
+            a little more special.
+          </p>
+          <a href="#shop" class="primary-button">Explore the collection <span>→</span></a>
+          <div class="hero-caption">Thoughtful details, joyful days. ✿</div>
+        </div>
+
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1000&auto=format&fit=crop&q=85"
+            alt="A cosy writing desk with notebooks and stationery">
+          <div class="image-note">A little something<br>for your bookshelf ♡</div>
+          <span class="hero-flower flower-one">✿</span>
+          <span class="hero-flower flower-two">✽</span>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <span>✿ BOOKMARKS</span>
+        <span>♡ PERSONALISATION</span>
+        <span>✿ STICKERS</span>
+        <span>♡ LITTLE JOYS</span>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="benefits">
+      <div class="container benefits-grid">
+        <div><span>✿</span><p>Thoughtful designs</p></div>
+        <div><span>♡</span><p>Made for book lovers</p></div>
+        <div><span>✧</span><p>Little gifts, big smiles</p></div>
+      </div>
+    </section>
+
+    <!-- SHOP -->
+    <section class="shop section" id="shop">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">THE LITTLE SHOP</span>
+          <h2>Find your <em>favourite.</em></h2>
+          <p>Little treasures to collect, gift and enjoy.</p>
+        </div>
+
+        <div class="filters" aria-label="Filter products">
+          <button class="filter-button active" data-category="all">All items</button>
+          <button class="filter-button" data-category="bookmarks">Bookmarks</button>
+          <button class="filter-button" data-category="custom">Custom bookmarks</button>
+          <button class="filter-button" data-category="stickers">Stickers</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Products are added by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE -->
+    <section class="feature section">
+      <div class="container feature-grid">
+        <div class="feature-image">
+          <img
+            src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=900&auto=format&fit=crop&q=85"
+            alt="Books and a cosy reading setup">
+          <span class="feature-sticker">READ<br>MORE ♡</span>
+        </div>
+        <div class="feature-text">
+          <span class="eyebrow">FOR THE LOVE OF READING</span>
+          <h2>Every book deserves a <em>pretty place to pause.</em></h2>
+          <p>
+            Make your reading time feel special with little
+            accessories that celebrate stories, creativity
+            and the joy of turning a page.
+          </p>
+          <a href="#shop" class="text-button">Shop bookmarks <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="container about-inner">
+        <span class="about-flower">✿</span>
+        <span class="eyebrow">A LITTLE ABOUT US</span>
+        <h2>Welcome to our little corner of <em>happy things.</em></h2>
+        <p>
+          Page & Petal is a developing stationery brand inspired
+          by books, creativity and the beauty of everyday details.
+          We hope to bring a little extra joy to your desk,
+          your bookshelf and your gifting moments.
+        </p>
+        <span class="signature">With love, Page & Petal ♡</span>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER / CONTACT -->
+    <section class="contact section" id="contact">
+      <div class="container contact-inner">
+        <span class="eyebrow">SAY HELLO</span>
+        <h2>Let's make something <em>lovely.</em></h2>
+        <p>Have a question or an idea for a custom design? We'd love to hear from you.</p>
+        <a class="primary-button" href="mailto:">Get in touch <span>→</span></a>
+        <small>Our contact email will be added before launch.</small>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-main">
+      <a href="#home" class="logo footer-logo">
+        <span class="logo-flower">✿</span>
+        <span>Page <i>&</i> Petal<small>STATIONERY & LITTLE JOYS</small></span>
+      </a>
+      <p>Little things. Lovely stories. ♡</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Page & Petal. All rights reserved.</span>
+      <span>Made with care ✿</span>
+    </div>
+  </footer>
+
+  <!-- CART OVERLAY -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <!-- CART DRAWER -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart"
+    aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <span class="eyebrow">YOUR LITTLE FINDS</span>
+        <h2>Your Bag <em>♡</em></h2>
+      </div>
+      <button class="close-cart" id="closeCart" aria-label="Close cart">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">Your bag is waiting for something lovely. ♡</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">₹0</strong>
+      </div>
+      <p class="cart-disclaimer">Delivery charges, if applicable, are calculated separately.</p>
+      <button class="checkout-button" id="checkoutButton">Review order <span>→</span></button>
+      <button class="continue-shopping" id="continueShopping">Continue shopping</button>
+    </div>
+  </aside>
+
+  <!-- ORDER REVIEW MODAL -->
+  <div class="modal-overlay" id="orderModal" aria-hidden="true">
+    <div class="order-modal" role="dialog" aria-modal="true"
+      aria-labelledby="orderTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+      <span class="eyebrow">ALMOST THERE</span>
+      <h2 id="orderTitle">Your lovely little order</h2>
+      <p class="modal-description">
+        Review your items below. This demo does not take payments
+        or submit an actual order.
+      </p>
+      <div id="orderSummary" class="order-summary"></div>
+      <div class="subtotal-row modal-total">
+        <span>Subtotal</span>
+        <strong id="modalSubtotal">₹0</strong>
+      </div>
+      <p class="demo-notice">
+        To accept real orders, an adult must configure a business
+        contact method, delivery process and secure payment provider.
+      </p>
+      <button class="checkout-button" id="copyOrder">Copy order summary</button>
+      <p class="copy-feedback" id="copyFeedback" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
